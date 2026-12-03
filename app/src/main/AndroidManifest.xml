@@ -41,7 +41,6 @@
         android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="29" /> <!-- Write files on older Android -->
     <uses-permission android:name="android.permission.CAMERA" /> <!-- QR scanner for Friend Challenge -->
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" /> <!-- Install APK updates from within app -->
 
     <queries>
         <intent>
