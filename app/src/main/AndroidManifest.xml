@@ -5,7 +5,7 @@
  *
  * Licensed under the MIT License.
  * See the LICENSE file in the project root for details.
--->
+ -->
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
@@ -25,7 +25,6 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.CAMERA" />
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
         tools:ignore="ProtectedPermissions" />
@@ -163,7 +162,7 @@
             android:noHistory="true"
             android:taskAffinity="" />
 
-<activity android:name=".ReelsBlockActivity"
+        <activity android:name=".ReelsBlockActivity"
             android:exported="false"
             android:showOnLockScreen="true"
             android:turnScreenOn="true"
