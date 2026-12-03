@@ -10,27 +10,38 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
-    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
-    <uses-permission android:name="android.permission.WAKE_LOCK" />
-    <uses-permission android:name="android.permission.WRITE_SETTINGS" tools:ignore="ProtectedPermissions" />
-    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
-        tools:ignore="QueryAllPackagesPermission" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <uses-permission android:name="android.permission.CAMERA" />
-    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"
-        tools:ignore="ProtectedPermissions" />
-
-    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage" />
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Daily reports & prayer time alerts -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" /> <!-- Keep watchdog service running -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" /> <!-- Special-use FGS on Android 14+ -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Keep CPU awake during critical tasks -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" /> <!-- Auto-restart app after reboot -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" /> <!-- Exact 9 PM daily report alarm -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" /> <!-- Exact alarms for prayer times -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" /> <!-- Ask user to exclude from battery saver -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" /> <!-- Show block overlay screens -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" /> <!-- Modify system settings (DNS filter) -->
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions" /> <!-- Detect currently running apps -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermissions" /> <!-- Scan installed apps for gambling/harmful apps -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!-- Accurate prayer times & Qibla -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> <!-- Approximate location fallback -->
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" /> <!-- Scan video files (Android 11+) -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" /> <!-- Read files on older Android -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29" /> <!-- Write files on older Android -->
+    <uses-permission android:name="android.permission.CAMERA" /> <!-- QR scanner for Friend Challenge -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" /> <!-- Install APK updates from within app -->
 
     <queries>
         <intent>
@@ -49,10 +60,9 @@
         android:icon="@mipmap/ic_launcher"
         android:theme="@style/Theme.MRZN">
 
-        <activity android:name=".VideoBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".GamblingBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".HarmfulAppBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".SplashActivity" android:exported="true"
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
             android:theme="@style/Theme.MRZN">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -60,60 +70,77 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".LanguageSelectionActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".ModeSelectionActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
+        <activity android:name=".LanguageSelectionActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".ModeSelectionActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
         <activity android:name=".PrivacyActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".SetupActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".MainActivity"
+        <activity android:name=".SetupActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity
+            android:name=".MainActivity"
             android:exported="false"
             android:launchMode="singleTop"
             android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".LogsActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".AppInfoActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
+        <activity android:name=".LogsActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".AppInfoActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".DebugLogActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".ShareActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".DnsFilterActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".UrlBlocklistActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".SearchFilterActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".BlockedAppsActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".WhitelistActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".FriendChallengeActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".FriendDetailActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".ProfileActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".LiveUiViewerActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".BlockedDetailActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
         <activity android:name=".PrayerTimeActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".DebugLogActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
 
-        <activity android:name=".ShareActivity"
+        <activity
+            android:name=".ProtectionOffActivity"
             android:exported="false"
-            android:theme="@style/Theme.MRZN" />
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:noHistory="true"
+            android:taskAffinity="" />
+        <activity
+            android:name=".WhitelistBlockActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:noHistory="true"
+            android:taskAffinity="" />
+        <activity
+            android:name=".BlockerActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:noHistory="true"
+            android:taskAffinity="" />
+        <activity
+            android:name=".ReelsBlockActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop" />
+        <activity
+            android:name=".SearchBlockActivity"
+            android:exported="false"
+            android:showOnLockScreen="true"
+            android:turnScreenOn="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop" />
 
-        <activity android:name=".DnsFilterActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".UrlBlocklistActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".SearchFilterActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".BlockedAppsActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".WhitelistActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
+        <activity android:name=".GamblingBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".HarmfulAppBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".VideoBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
+        <activity android:name=".UninstallBlockActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
 
         <activity
             android:name=".AnyOrientationCaptureActivity"
@@ -121,85 +148,29 @@
             android:stateNotNeeded="true"
             android:theme="@style/Theme.MRZN"
             android:windowSoftInputMode="stateAlwaysHidden" />
-        <activity android:name=".ProfileActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".FriendDetailActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".FriendChallengeActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
 
-        <activity android:name="com.mrzn.blocker.SearchFilterActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name="com.mrzn.blocker.UrlBlocklistActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name="com.mrzn.blocker.DnsFilterActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name="com.mrzn.blocker.FriendChallengeActivity" android:exported="false" android:theme="@style/Theme.MRZN" />
-        <activity android:name=".BlockedDetailActivity"
-            android:exported="false"
-            android:theme="@style/Theme.MRZN" />
-
-        <activity android:name=".ProtectionOffActivity" android:windowSoftInputMode="adjustResize"
-            android:exported="false"
-            android:showOnLockScreen="true"
-            android:turnScreenOn="true"
-            android:excludeFromRecents="true"
-            android:launchMode="singleInstance"
-            android:noHistory="true"
-            android:taskAffinity="" />
-
-        <activity android:name=".WhitelistBlockActivity"
-            android:exported="false"
-            android:showOnLockScreen="true"
-            android:turnScreenOn="true"
-            android:excludeFromRecents="true"
-            android:launchMode="singleInstance"
-            android:noHistory="true"
-            android:taskAffinity="" />
-
-        <activity android:name=".BlockerActivity"
-            android:exported="false"
-            android:showOnLockScreen="true"
-            android:turnScreenOn="true"
-            android:excludeFromRecents="true"
-            android:launchMode="singleInstance"
-            android:noHistory="true"
-            android:taskAffinity="" />
-
-        <activity android:name=".ReelsBlockActivity"
-            android:exported="false"
-            android:showOnLockScreen="true"
-            android:turnScreenOn="true"
-            android:excludeFromRecents="true"
-            android:launchMode="singleTop" />
-
-        <activity android:name=".SearchBlockActivity"
-            android:exported="false"
-            android:showOnLockScreen="true"
-            android:turnScreenOn="true"
-            android:excludeFromRecents="true"
-            android:launchMode="singleTop" />
-
-        <service android:name=".BlockerAccessibilityService"
+        <service
+            android:name=".BlockerAccessibilityService"
             android:exported="true"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />
             </intent-filter>
-            <meta-data android:name="android.accessibilityservice"
+            <meta-data
+                android:name="android.accessibilityservice"
                 android:resource="@xml/accessibility_service_config" />
         </service>
+        <service
+            android:name=".ServiceWatchdog"
+            android:exported="false"
+            android:foregroundServiceType="specialUse" />
+        <service
+            android:name=".WidgetUpdateService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse" />
 
-
-        <service android:name=".WidgetUpdateService"
-            android:exported="false" />
-
-        <service android:name=".VideoScanService" android:exported="false" />
-        <service android:name=".ServiceWatchdog"
-            android:exported="false" />
-
-        <receiver android:name=".VerseReceiver" android:exported="false" />
-        <receiver android:name=".DailySummaryReceiver" android:exported="false" />
-        <receiver android:name=".WidgetCheckInReceiver" android:exported="false" />
-        <receiver android:name=".WatchdogAlarmReceiver" android:exported="false" />
-
-        <receiver android:name=".BootReceiver"
+        <receiver
+            android:name=".BootReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter>
@@ -209,38 +180,43 @@
                 <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
             </intent-filter>
         </receiver>
-
-        <receiver android:name=".MyDeviceAdminReceiver"
+        <receiver
+            android:name=".MyDeviceAdminReceiver"
             android:permission="android.permission.BIND_DEVICE_ADMIN"
             android:exported="true">
-            <meta-data android:name="android.app.device_admin"
+            <meta-data
+                android:name="android.app.device_admin"
                 android:resource="@xml/device_admin" />
             <intent-filter>
                 <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
             </intent-filter>
         </receiver>
+        <receiver android:name=".WatchdogAlarmReceiver" android:exported="false" />
+        <receiver android:name=".DailySummaryReceiver" android:exported="false" />
+        <receiver android:name=".VerseReceiver" android:exported="false" />
 
         <receiver android:name=".BadgeWidget" android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
-            <meta-data android:name="android.appwidget.provider"
+            <meta-data
+                android:name="android.appwidget.provider"
                 android:resource="@xml/widget_badge_info" />
         </receiver>
-
         <receiver android:name=".IronWillWidget" android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
-            <meta-data android:name="android.appwidget.provider"
+            <meta-data
+                android:name="android.appwidget.provider"
                 android:resource="@xml/widget_iron_will_info" />
         </receiver>
-
         <receiver android:name=".MissionWidget" android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
-            <meta-data android:name="android.appwidget.provider"
+            <meta-data
+                android:name="android.appwidget.provider"
                 android:resource="@xml/widget_mission_info" />
         </receiver>
 
