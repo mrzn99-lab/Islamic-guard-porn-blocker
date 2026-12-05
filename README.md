@@ -51,6 +51,10 @@ A fully offline Android protection app that detects and blocks inappropriate con
 
 ---
 
+> ✅ VirusTotal Verified: No security vendors flagged this file as malicious
+> 📄 Check here: [https://www.virustotal.com/gui/file/aed3a8a5892b5c22e4ffbc5dfa394665c006451b029721eb01c4edca28147022/detection]
+> Size: 43.02 MB
+
 ## 🤲 Islamic Values
 
 > "Tell the believing men to lower their gaze and guard their chastity. That is purer for them."
