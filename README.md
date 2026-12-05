@@ -37,7 +37,7 @@ A fully offline Android protection app that detects and blocks inappropriate con
 ## 📋 Requirements
 
 - **Android 11+** (API 30)
-- ~50 MB storage
+- ~44 MB storage
 
 ---
 
@@ -52,7 +52,9 @@ A fully offline Android protection app that detects and blocks inappropriate con
 ---
 
 > ✅ VirusTotal Verified: No security vendors flagged this file as malicious
+> 
 > 📄 Check here: [https://www.virustotal.com/gui/file/aed3a8a5892b5c22e4ffbc5dfa394665c006451b029721eb01c4edca28147022/detection]
+> 
 > Size: 43.02 MB
 
 ## 🤲 Islamic Values
