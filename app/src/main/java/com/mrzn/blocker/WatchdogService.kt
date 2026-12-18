@@ -1,5 +1,14 @@
 package com.mrzn.blocker
 
+
+/*
+ * Copyright (c) 2026 MRZN
+ *
+ * Licensed under the MIT License.
+ * See the LICENSE file in the project root for details.
+ */
+
+
 import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
