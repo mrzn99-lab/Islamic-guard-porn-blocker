@@ -10,7 +10,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/mrzn99-lab/Islamic-guard-porn-blocker?style=for-the-badge&logo=github&color=2F855A)](https://github.com/mrzn99-lab/Islamic-guard-porn-blocker/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#-installation)
 [![Privacy](https://img.shields.io/badge/AI-On--Device-6366F1?style=for-the-badge&logo=tensorflow&logoColor=white)](#-privacy--security)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-BUSL--1.1-blue?style=for-the-badge)](LICENSE)
 
 [**Download Latest APK**](https://github.com/mrzn99-lab/Islamic-guard-porn-blocker/releases/latest) · [Features](#-core-features) · [Screenshots](#-screenshots) · [FAQ](#-frequently-asked-questions)
 

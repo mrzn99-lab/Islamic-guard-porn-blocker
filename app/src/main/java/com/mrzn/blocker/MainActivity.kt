@@ -3,7 +3,7 @@ package com.mrzn.blocker
 /*
  * Copyright (c) 2026 MRZN
  *
- * Licensed under the MIT License.
+ * Licensed under the Business Source License 1.1.
  * See the LICENSE file in the project root for details.
  */
 
