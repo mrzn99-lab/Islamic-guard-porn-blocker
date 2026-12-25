@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/missionRoot" android:background="@drawable/widget_bg" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/mBadge" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/ic_milestone" android:scaleType="fitCenter" />
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/mDays" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="0 days" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingLeft="8.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.3">
+        <TextView android:textSize="34.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="right" android:id="@id/mStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ON" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="right" android:id="@id/mMissionLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="NEXT MISSION" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+            <ProgressBar android:id="@id/mProgress" android:layout_width="0.0dp" android:layout_height="14.0dp" android:max="100" android:progress="0" android:layout_weight="1.0" style="?android:progressBarStyleHorizontal" />
+            <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/mPercent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="0%" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
