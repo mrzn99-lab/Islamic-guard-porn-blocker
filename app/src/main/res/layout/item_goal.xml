@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_goal" android:contentDescription="Goal" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:id="@id/tvGoalName" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Goal Name" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvGoalDays" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0/30" />
+    </LinearLayout>
+    <ProgressBar android:id="@id/goalProgress" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_marginTop="14.0dp" android:max="100" android:progress="0" android:progressTint="@color/neon_green" android:progressBackgroundTint="#1a00e676" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:id="@id/tvGoalStart" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Started: -" android:layout_weight="1.0" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:id="@id/tvGoalTarget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Target: -" />
+    </LinearLayout>
+</LinearLayout>

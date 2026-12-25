@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="4.0dp" android:text="PROGRESS" android:letterSpacing="0.3" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="Your journey at a glance" />
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvStatBest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="LONGEST" android:letterSpacing="0.15" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="14.0dp" android:layout_marginBottom="14.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvStatCurrent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="CURRENT" android:letterSpacing="0.15" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="14.0dp" android:layout_marginBottom="14.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvStatTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="TOTAL" android:letterSpacing="0.15" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff5252" android:id="@id/tvResetToday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TODAY" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff5252" android:id="@id/tvResetWeek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WEEK" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff5252" android:id="@id/tvResetMonth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 DAYS" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff5252" android:id="@id/tvResetTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="9.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOTAL" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="LAST 30 DAYS" android:letterSpacing="0.2" />
+        <GridLayout android:id="@id/calendarGrid" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:columnCount="10" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="THIS WEEK" android:letterSpacing="0.2" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/weekContainer" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:text="RECENT RESETS" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="vertical" android:id="@id/recentResetList" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" />
+    </LinearLayout>
+</ScrollView>

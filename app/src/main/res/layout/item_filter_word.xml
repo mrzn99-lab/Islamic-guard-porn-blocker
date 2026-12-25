@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:id="@id/tvWord" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="word" android:layout_weight="1.0" android:fontFamily="monospace" />
+    <LinearLayout android:id="@id/btnDeleteWord" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="11.0sp" android:textColor="@color/neon_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remove" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="16.0sp" android:textColor="#ffffff" android:textColorHint="#5c6f66" android:id="@id/etCitySearch" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:hint="Search city..." android:maxLines="1" android:inputType="text" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvSuggestions" android:background="#0a1410" android:layout_width="match_parent" android:layout_height="300.0dp" android:layout_marginTop="8.0dp" />
+</LinearLayout>

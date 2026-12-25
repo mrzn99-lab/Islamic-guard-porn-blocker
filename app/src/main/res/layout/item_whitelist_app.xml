@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivAppIcon" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_goal" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:ellipsize="end" android:id="@id/tvAppName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="App" android:maxLines="1" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:id="@id/tvAppPkg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+    </LinearLayout>
+    <TextView android:id="@id/btnAppTimer" android:visibility="gone" android:background="@drawable/card_neon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:paddingLeft="12.0dp" android:paddingTop="8.0dp" android:paddingRight="12.0dp" android:paddingBottom="8.0dp" android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_cyan" android:text="Timer" android:drawableStart="@drawable/ic_m3_timer" android:drawablePadding="4.0dp" android:drawableTint="@color/neon_cyan" android:gravity="center_vertical" android:focusable="true" android:clickable="true" />
+    <Switch android:id="@id/swAppAllowed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:padding="6.0dp" android:minWidth="56.0dp" android:minHeight="44.0dp" />
+</LinearLayout>

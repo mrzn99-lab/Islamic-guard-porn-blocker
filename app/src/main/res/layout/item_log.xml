@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/card_bg" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivThumb" android:background="#223a2c" android:layout_width="80.0dp" android:layout_height="80.0dp" android:scaleType="centerCrop" android:contentDescription="thumbnail" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="80.0dp" android:layout_marginLeft="12.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#d4af37" android:id="@id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--:--" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff6b6b" android:id="@id/tvScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Score: 0.00" />
+        <TextView android:textSize="11.0sp" android:textColor="#aaaaaa" android:id="@id/tvReason" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Reason:" />
+        <TextView android:textSize="11.0sp" android:textColor="#aaaaaa" android:ellipsize="end" android:id="@id/tvPkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="App:" android:maxLines="1" />
+    </LinearLayout>
+    <TextView android:textSize="22.0sp" android:textColor="#d4af37" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=">" />
+</LinearLayout>

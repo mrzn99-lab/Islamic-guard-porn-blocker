@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/homeRoot" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="16.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/profileHeader" android:background="#0f1f18" android:padding="12.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:layout_width="52.0dp" android:layout_height="52.0dp">
+                    <ImageView android:layout_gravity="center" android:id="@id/ivProfilePic" android:background="@drawable/circle_icon" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/app_logo" android:scaleType="centerCrop" />
+                </FrameLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_weight="1.0">
+                    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tvProfileName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="User" />
+                    <TextView android:textSize="11.0sp" android:textColor="#00e676" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My Deen, My Shield" />
+                </LinearLayout>
+                <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/ic_chevron_right" />
+            </LinearLayout>
+            <com.mrzn.blocker.RotatingGradientView android:id="@id/profileGlow" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IRON WILL" android:letterSpacing="0.35" />
+            <ImageView android:id="@id/ivShieldPulse" android:layout_width="32.0dp" android:layout_height="32.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/app_logo" android:contentDescription="shield" />
+            <View android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:id="@id/tvModeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Easy Mode" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Still, I Rise." android:letterSpacing="0.15" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/heroFrame" android:layout_width="280.0dp" android:layout_height="280.0dp" android:layout_marginTop="20.0dp">
+            <View android:id="@id/homeGlow" android:background="@drawable/glow_colorful" android:layout_width="280.0dp" android:layout_height="280.0dp" android:alpha="0.7" />
+            <com.mrzn.blocker.CircularProgressView android:layout_gravity="center" android:id="@id/circularProgress" android:layout_width="260.0dp" android:layout_height="260.0dp" />
+            <com.mrzn.blocker.ParticleView android:id="@id/homeParticles" android:focusable="false" android:clickable="false" android:layout_width="280.0dp" android:layout_height="280.0dp" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="88.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvDays" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:includeFontPadding="false" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/neon_cyan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="DAYS" android:letterSpacing="0.5" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/gold" android:id="@id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="00h : 00m : 00s" android:fontFamily="monospace" />
+            </LinearLayout>
+        </FrameLayout>
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Begin your journey" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnStart" android:background="@drawable/btn_premium_green" android:padding="18.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/bg_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="START" android:letterSpacing="0.3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnReset" android:background="@drawable/btn_premium_red" android:padding="16.0dp" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RESET" android:letterSpacing="0.3" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvBest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="BEST" android:letterSpacing="0.2" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_marginTop="14.0dp" android:layout_marginBottom="14.0dp" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="16.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="TOTAL" android:letterSpacing="0.2" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:text="SYSTEM STATUS" android:letterSpacing="0.25" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_check_circle" android:contentDescription="check" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="Accessibility" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvStatusAcc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_check_circle" android:contentDescription="check" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="Device Admin" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvStatusAdmin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_check_circle" android:contentDescription="check" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="Usage Access" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvStatusUsage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_check_circle" android:contentDescription="check" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="Screen Scanner" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvStatusScanner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/prayerCard" android:background="@drawable/card_premium" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp">
+            <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_mosque" android:tint="#00e676" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="11.0sp" android:textColor="#8fa39a" android:id="@id/tvPrayerCity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dhaka" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tvPrayerNext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Next: Dhuhr at 12:00 PM" />
+            </LinearLayout>
+            <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_chevron_right" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="20.0dp" />
+    </LinearLayout>
+</ScrollView>

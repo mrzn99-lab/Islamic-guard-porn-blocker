@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ivRowThumb" android:background="#1a2d22" android:layout_width="56.0dp" android:layout_height="56.0dp" android:scaleType="centerCrop" android:contentDescription="thumb" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvRowType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Safe" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:id="@id/tvRowTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Just now" />
+    </LinearLayout>
+    <ImageView android:id="@id/ivRowStatus" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_check_circle" android:contentDescription="status" />
+</LinearLayout>

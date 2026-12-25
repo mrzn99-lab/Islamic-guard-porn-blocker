@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/widgetRoot" android:background="#0a1410" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#00e676" android:id="@id/wAppName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ISLAMIC GUARD" />
+    <TextView android:textSize="11.0sp" android:textColor="#00e676" android:id="@id/wStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="ACTIVE" />
+    <TextView android:textSize="11.0sp" android:textColor="#cccccc" android:id="@id/wProtection" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="PROTECTION: ON" />
+    <TextView android:textSize="11.0sp" android:textColor="#ffc107" android:id="@id/wNextBadge" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="NEXT BADGE: 7 DAYS" />
+    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#00e676" android:id="@id/wProgressText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="0%" />
+    <TextView android:textSize="11.0sp" android:textColor="#00e676" android:gravity="center" android:id="@id/wBtnOpen" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="OPEN ISLAMIC GUARD" />
+</LinearLayout>

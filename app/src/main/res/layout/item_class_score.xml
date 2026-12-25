@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:textColor="@color/text_white" android:id="@id/tvClassName" android:layout_width="80.0dp" android:layout_height="wrap_content" android:text="Porn" />
+    <FrameLayout android:id="@id/barTrack" android:background="#2a0f0f" android:layout_width="0.0dp" android:layout_height="6.0dp" android:layout_weight="1.0">
+        <View android:id="@id/barFill" android:background="@color/neon_red" android:layout_width="0.0dp" android:layout_height="6.0dp" />
+    </FrameLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/neon_red" android:gravity="right" android:id="@id/tvClassScore" android:layout_width="50.0dp" android:layout_height="wrap_content" android:text="0.82" />
+</LinearLayout>

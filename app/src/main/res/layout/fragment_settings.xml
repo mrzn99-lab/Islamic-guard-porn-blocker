@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="SETTINGS" android:letterSpacing="0.3" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="Configure your protection" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="PROTECTION" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Current Mode" android:layout_weight="1.0" />
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvModeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Easy Mode" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowUpgrade" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/gold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Upgrade Protection" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/neon_green" android:id="@id/tvModeStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:text="Upgrade available" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowBlockedApps" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Block Apps" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:text="APPEARANCE" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowTheme" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Background Theme" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/neon_green" android:id="@id/tvThemeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:text="Default" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowLanguage" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Language" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/neon_green" android:id="@id/tvLangLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:text="বাংলা" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Notifications" android:layout_weight="1.0" />
+                <Switch android:id="@id/swNotifications" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Sound Effects" android:layout_weight="1.0" />
+                <Switch android:id="@id/swSound" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Animations" android:layout_weight="1.0" />
+                <Switch android:id="@id/swAnim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Reels / Shorts Blocker" android:layout_weight="1.0" />
+                <Switch android:id="@id/swReelsBlocker" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:text="CONTENT" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowDnsFilter" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="DNS Filter" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowSearchFilter" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Search Filter" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowUrlBlocklist" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="URL Blocklist" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowFriendChallenge" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Friend Challenge" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowViewLogs" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Scan Logs" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowClearData" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/neon_red" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Clear All Data" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="8.0dp" android:text="ABOUT" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowAbout" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="About Islamic Guard" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+            <View android:background="#1a00e676" android:layout_width="match_parent" android:layout_height="1.0dp" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/rowShare" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Share" android:layout_weight="1.0" />
+                <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_back" android:rotation="180.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_dim" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="20.0dp" android:text="Islamic Guard v5.1" />
+    </LinearLayout>
+</ScrollView>
