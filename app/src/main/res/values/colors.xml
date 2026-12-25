@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#050a08</color>
+    <color name="bg_card">#0f1f18</color>
+    <color name="bg_card2">#0c1a14</color>
+    <color name="bg_dark">#0a1410</color>
+    <color name="border_green">#3300e676</color>
+    <color name="gold">#ffc107</color>
+    <color name="neon_cyan">#00e5ff</color>
+    <color name="neon_green">#00e676</color>
+    <color name="neon_green_dim">#00c853</color>
+    <color name="neon_orange">#ff6d00</color>
+    <color name="neon_red">#ff1744</color>
+    <color name="text_dim">#5c6f66</color>
+    <color name="text_gray">#8fa39a</color>
+    <color name="text_white">#ffffff</color>
+</resources>
