@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/btnBack" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Share" android:layout_weight="1.0" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp" android:text="Share your progress and inspire others" />
+        <ImageView android:id="@id/ivPreview" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true" android:contentDescription="share preview" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="Caption" android:letterSpacing="0.2" />
+        <EditText android:textSize="13.0sp" android:textColor="#ffffff" android:textColorHint="#5c6f66" android:gravity="start|top" android:id="@id/etCaption" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:minHeight="120.0dp" android:maxLines="6" android:maxLength="280" android:inputType="textMultiLine" />
+        <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:text="Share to" android:letterSpacing="0.2" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="5.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnShareFacebook" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:background="#1877f2" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="f" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Facebook" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnShareInstagram" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:background="#e4405f" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="I" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Instagram" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnShareWhatsapp" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:background="#25d366" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="W" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="WhatsApp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnShareTelegram" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:background="#0088cc" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="T" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="Telegram" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnShareMore" android:padding="8.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:background="#333333" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="•••" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="More" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnShareNow" android:background="@drawable/btn_premium_green" android:padding="18.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/bg_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SHARE" android:letterSpacing="0.15" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnShareApp" android:background="@drawable/card_premium" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="16.0dp">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SHARE APP" android:letterSpacing="0.15" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

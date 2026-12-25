@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#0a0f1f" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#00e676" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="24.0dp" android:text="🔒 ACCESS BLOCKED" android:letterSpacing="0.1" />
+        <TextView android:textSize="80.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="🔍" />
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="This content is restricted for your safety" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/card_premium" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#5c6f66" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BLOCKED KEYWORD" android:letterSpacing="0.25" />
+            <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ffc107" android:gravity="center" android:id="@id/tvKeyword" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="keyword" />
+            <TextView android:textSize="12.0sp" android:textColor="#8fa39a" android:id="@id/tvAppName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Browser" />
+        </LinearLayout>
+        <TextView android:textSize="72.0sp" android:textStyle="bold" android:textColor="#00e676" android:gravity="center" android:id="@id/tvTimer" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="9" android:fontFamily="monospace" />
+        <TextView android:textSize="13.0sp" android:textColor="#aaaaaa" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="Please wait..." />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp">
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="#00e676" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="REMINDER" android:letterSpacing="0.2" />
+            <TextView android:textSize="18.0sp" android:textColor="#d4af37" android:gravity="center" android:id="@id/tvArabic" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:lineSpacingExtra="6.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:gravity="center" android:id="@id/tvBangla" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:lineSpacingExtra="4.0dp" />
+            <TextView android:textSize="11.0sp" android:textStyle="italic" android:textColor="#8fa39a" android:gravity="center" android:id="@id/tvRef" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnClose" android:background="@drawable/btn_premium_green" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:alpha="0.4">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#0a0f1f" android:id="@id/tvCloseLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PLEASE WAIT (9s)" android:letterSpacing="0.15" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:text="Welcome" />
+            <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:id="@id/tvPrivacy" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:lineSpacingExtra="4.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:id="@id/tvBenefits" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:lineSpacingExtra="4.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:id="@id/tvDrawbacks" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:lineSpacingExtra="4.0dp" />
+            <TextView android:textSize="13.0sp" android:textColor="#e0e0e0" android:id="@id/tvTerms" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnContinue" android:background="@drawable/btn_premium_green" android:padding="18.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/bg_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="I AGREE — CONTINUE" android:letterSpacing="0.15" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/btnBack" android:padding="10.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_back" android:contentDescription="Back" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Protection Level" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:id="@id/tvModeTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Choose Protection Level" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvModeSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="24.0dp" android:text="আপনার সুরক্ষার মাত্রা বেছে নিন" />
+            <LinearLayout android:orientation="vertical" android:id="@id/cardEasy" android:background="@drawable/card_premium" android:padding="20.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="28.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🟢" />
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Easy Mode" android:layout_weight="1.0" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select →" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Simple protection. No uninstall lock." />
+                <TextView android:textSize="11.0sp" android:textColor="#8fa39a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="✓ Video Block   ✓ Search Block   ✓ Iron Will" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/cardHard" android:background="@drawable/card_premium" android:padding="20.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="28.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🟡" />
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Hard Mode" android:layout_weight="1.0" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select →" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Device Admin required. Prevents uninstall." />
+                <TextView android:textSize="11.0sp" android:textColor="#8fa39a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="✓ Everything in Easy   ✓ Anti-Uninstall" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/cardExtra" android:background="@drawable/card_premium" android:padding="20.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="28.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔴" />
+                    <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Extra Hard Mode" android:layout_weight="1.0" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select →" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Maximum protection. ADB setup required." />
+                <TextView android:textSize="11.0sp" android:textColor="#8fa39a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="✓ Everything in Hard   ✓ Force Stop Block   ✓ Safe Mode Block" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ffc107" android:gravity="center" android:id="@id/tvModeWarning" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="You can upgrade anytime, but cannot downgrade" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

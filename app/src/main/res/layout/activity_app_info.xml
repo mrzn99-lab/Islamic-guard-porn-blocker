@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/btnClose" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="About" android:layout_weight="1.0" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="120.0dp" android:layout_height="120.0dp" android:layout_marginTop="24.0dp" android:src="@drawable/app_logo" />
+        <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="Islamic Guard" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_gray" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:text="Version 5.0" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvAboutTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="About" />
+            <TextView android:textSize="13.0sp" android:textColor="#cccccc" android:id="@id/tvAboutBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvFeaturesTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Features" />
+            <TextView android:textSize="13.0sp" android:textColor="#cccccc" android:id="@id/tvFeaturesBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:lineSpacingExtra="6.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvPrivacyTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Privacy" />
+            <TextView android:textSize="13.0sp" android:textColor="#cccccc" android:id="@id/tvPrivacyBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvTutorialTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Tutorial" />
+            <TextView android:textSize="12.0sp" android:textColor="#aaaaaa" android:id="@id/tvTutorialSub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/rowYoutube" android:background="@drawable/btn_premium_green" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="14.0sp" android:textColor="@color/bg_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶  " />
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/bg_black" android:id="@id/tvYoutubeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="YouTube Channel" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/neon_green" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:text="Verily, in the remembrance of Allah do hearts find rest.\n- Surah Ar-Ra'd, 13:28" android:lineSpacingExtra="4.0dp" />
+    </LinearLayout>
+</ScrollView>

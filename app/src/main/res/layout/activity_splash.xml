@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/bg_black" android:padding="32.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="200.0dp" android:layout_height="200.0dp">
+        <ImageView android:id="@id/splashGlow" android:layout_width="200.0dp" android:layout_height="200.0dp" android:src="@drawable/glow_circle" android:contentDescription="glow" android:alpha="0.0" />
+        <com.mrzn.blocker.ParticleView android:id="@id/splashParticles" android:layout_width="200.0dp" android:layout_height="200.0dp" />
+        <ImageView android:layout_gravity="center" android:id="@id/splashIcon" android:layout_width="120.0dp" android:layout_height="120.0dp" android:src="@drawable/app_logo" android:contentDescription="Logo" />
+    </FrameLayout>
+    <TextView android:textSize="28.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/splashTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="ISLAMIC GUARD" android:alpha="0.0" android:letterSpacing="0.15" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:id="@id/splashSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Your Deen · Your Shield" android:alpha="0.0" android:letterSpacing="0.3" />
+    <ProgressBar android:id="@id/splashProgress" android:layout_width="220.0dp" android:layout_height="4.0dp" android:layout_marginTop="60.0dp" android:max="100" android:progress="0" android:alpha="0.0" android:progressTint="@color/neon_green" android:progressBackgroundTint="#1a00e676" style="?android:progressBarStyleHorizontal" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/splashStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="INITIALIZING..." android:alpha="0.0" android:letterSpacing="0.25" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/text_dim" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="120.0dp" android:text="Your Privacy · Our Priority" />
+</LinearLayout>

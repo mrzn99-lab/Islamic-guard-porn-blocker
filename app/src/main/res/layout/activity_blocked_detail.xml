@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#0a1f14" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="22.0sp" android:textColor="#d4af37" android:gravity="center" android:id="@id/btnClose" android:background="@drawable/circle_icon" android:focusable="true" android:clickable="true" android:layout_width="44.0dp" android:layout_height="44.0dp" android:text="&lt;" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#d4af37" android:gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Blocked Content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ImageView android:id="@id/ivDetail" android:background="#1a2d22" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="16.0dp" android:scaleType="fitCenter" android:layout_weight="1.0" android:contentDescription="blocked image" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/card_bg" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#d4af37" android:id="@id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--:--" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff6b6b" android:id="@id/tvScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Score: 0.00" />
+        <TextView android:textSize="12.0sp" android:textColor="#aaaaaa" android:id="@id/tvReason" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Reason:" />
+        <TextView android:textSize="11.0sp" android:textColor="#888888" android:id="@id/tvPkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="App:" />
+    </LinearLayout>
+</LinearLayout>

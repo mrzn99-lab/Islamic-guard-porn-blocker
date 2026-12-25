@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/bg_black" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="64.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="🛡️" />
+    <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:id="@id/tvLangTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose Language" android:letterSpacing="0.05" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvLangSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="40.0dp" android:text="ভাষা নির্বাচন করুন" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cardBangla" android:background="@drawable/card_premium" android:padding="24.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+        <TextView android:textSize="36.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🇧🇩" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="বাংলা" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Bangla" />
+        </LinearLayout>
+        <TextView android:textSize="24.0sp" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="→" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cardEnglish" android:background="@drawable/card_premium" android:padding="24.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="36.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🇬🇧" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="English" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_gray" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="ইংরেজি" />
+        </LinearLayout>
+        <TextView android:textSize="24.0sp" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="→" />
+    </LinearLayout>
+    <TextView android:textSize="11.0sp" android:textColor="@color/text_dim" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="You can change language later in Settings" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/btnBack" android:padding="8.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_back" android:contentDescription="Back" />
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/text_white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:text="Scan Logs" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:padding="16.0dp" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:id="@id/tabAll" android:background="@drawable/pill_green" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="All" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tabSafe" android:background="@drawable/card_neon" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Safe" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tabBlocked" android:background="@drawable/card_neon" android:padding="8.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Blocked" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/logsContainer" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

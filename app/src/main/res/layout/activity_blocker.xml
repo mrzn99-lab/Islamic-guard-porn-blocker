@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <ImageView android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_warning" android:contentDescription="Warning" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="ISLAMIC GUARD" android:layout_weight="1.0" android:letterSpacing="0.15" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/animOverlay" android:layout_width="match_parent" android:layout_height="170.0dp" android:layout_marginTop="16.0dp">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/phaseScanning" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/pbScan" android:layout_width="64.0dp" android:layout_height="64.0dp" android:indeterminateTint="@color/neon_green" style="?android:progressBarStyle" />
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="Scanning..." android:letterSpacing="0.2" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/phaseBlocked" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/ivShieldBlock" android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/app_logo" android:contentDescription="blocked" />
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="CONTENT BLOCKED" android:letterSpacing="0.2" />
+            </LinearLayout>
+        </FrameLayout>
+        <TextView android:textSize="56.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:gravity="center" android:id="@id/tvTimer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="5s" android:alpha="0.0" android:fontFamily="monospace" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="20.0dp" android:text="Please stay focused." android:alpha="0.0" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="180.0dp" android:layout_marginBottom="20.0dp">
+            <ImageView android:id="@id/ivBlockerThumb" android:background="#1a0a08" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="blocked" />
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:layout_gravity="right|bottom" android:id="@id/tvBlockerLabel" android:background="@drawable/btn_premium_red" android:paddingLeft="10.0dp" android:paddingTop="4.0dp" android:paddingRight="10.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="NSFW" />
+        </FrameLayout>
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Detected Classes" />
+        <LinearLayout android:orientation="vertical" android:id="@id/classContainer" android:background="@drawable/card_premium" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvScoreInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnGoBack" android:background="@drawable/btn_premium_red" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.4">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvGoBackLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GO BACK (5s)" android:letterSpacing="0.15" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

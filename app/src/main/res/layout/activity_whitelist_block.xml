@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#0a0f1f" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <TextView android:textSize="22.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔒" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#00e676" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="ACCESS BLOCKED" android:layout_weight="1.0" android:letterSpacing="0.2" />
+        </LinearLayout>
+        <TextView android:textSize="80.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="📱" />
+        <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#ff5252" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="APP BLOCKED" android:letterSpacing="0.08" />
+        <TextView android:textSize="13.0sp" android:textColor="#aaaaaa" android:gravity="center" android:id="@id/tvSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="This app is blocked by Islamic Guard" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+            <ImageView android:id="@id/ivBlockedIcon" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/app_logo" />
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tvBlockedName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="App Name" />
+                <TextView android:textSize="10.0sp" android:textColor="#8fa39a" android:ellipsize="end" android:id="@id/tvBlockedPkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="package.name" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="48.0sp" android:textStyle="bold" android:textColor="#00e676" android:gravity="center" android:id="@id/tvTimer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="9" android:fontFamily="monospace" />
+        <TextView android:textSize="13.0sp" android:textColor="#aaaaaa" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="24.0dp" android:text="Please pause and reflect" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnClose" android:background="@drawable/btn_premium_green" android:padding="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.4">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#0a0f1f" android:id="@id/tvCloseLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CLOSE (9s)" android:letterSpacing="0.15" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

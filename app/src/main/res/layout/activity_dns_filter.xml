@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/btnBack" android:padding="10.0dp" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/ic_back" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/tvDnsTitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="DNS Filter" android:layout_weight="1.0" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="64.0sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="🛡" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_gray" android:gravity="center" android:id="@id/tvDnsSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="24.0dp" android:text="Blocks adult sites at network level" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:id="@id/tvStatusLabel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Current Status" android:layout_weight="1.0" />
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/neon_red" android:id="@id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OFF" />
+            </LinearLayout>
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:id="@id/tvHostHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="8.0dp" android:text="SAFE DNS HOSTNAME" android:letterSpacing="0.2" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <TextView android:textSize="13.0sp" android:textColor="@color/neon_green" android:id="@id/tvHostname" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="family.cloudflare-dns.com" android:layout_weight="1.0" android:fontFamily="monospace" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/btnCopy" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="COPY" />
+            </LinearLayout>
+            <TextView android:textSize="11.0sp" android:textStyle="bold" android:textColor="@color/text_gray" android:id="@id/tvHowtoHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="8.0dp" android:text="HOW TO ENABLE" android:letterSpacing="0.2" />
+            <LinearLayout android:orientation="vertical" android:background="@drawable/card_premium" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp">
+                <TextView android:textSize="13.0sp" android:textColor="#cccccc" android:id="@id/tvHowtoBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:lineSpacingExtra="6.0dp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnOpen" android:background="@drawable/btn_premium_green" android:padding="18.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/bg_black" android:id="@id/btnOpenLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OPEN PRIVATE DNS" android:letterSpacing="0.15" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnRefresh" android:background="@drawable/card_premium" android:padding="14.0dp" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/neon_green" android:id="@id/btnRefreshLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="↻ REFRESH STATUS" android:letterSpacing="0.1" />
+            </LinearLayout>
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_dim" android:gravity="center" android:id="@id/tvNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="" android:lineSpacingExtra="4.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
