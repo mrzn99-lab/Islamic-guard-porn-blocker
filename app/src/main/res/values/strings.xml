@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_desc">Islamic Guard monitors content to keep you protected.</string>
+    <string name="app_name">Islamic Guard</string>
+</resources>
