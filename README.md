@@ -15,6 +15,8 @@
 [**Download Latest APK**](https://github.com/mrzn99-lab/Islamic-guard-porn-blocker/releases/latest) · [Features](#-core-features) · [Screenshots](#-screenshots) · [FAQ](#-frequently-asked-questions)
 
 > ⚠️ Download only from the official **MRZN Apps & Games** links on this repository.
+>
+> This repository contains selected publicly available portions of Islamic Guard, not the complete app source code. The BUSL-1.1 license applies only to Licensor-owned materials included here; unpublished code and separately licensed third-party components are not covered.
 
 </div>
 

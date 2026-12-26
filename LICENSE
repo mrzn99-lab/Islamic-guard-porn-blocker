@@ -6,9 +6,12 @@ License text copyright (c) 2020 MariaDB Corporation Ab, All Rights Reserved.
 Parameters
 
 Licensor:             MRZN Apps & Games
-Licensed Work:        Islamic Guard, including the software and source code
-                      in this repository, excluding third-party materials
-                      subject to separate licenses.
+Licensed Work:        Only the portions of Islamic Guard source code and
+                      other materials owned by the Licensor and actually
+                      included in this repository with this License. This
+                      License does not cover the complete Islamic Guard
+                      product, any code or materials not published here,
+                      or third-party materials subject to separate licenses.
 Additional Use Grant: You may make production use of the Licensed Work solely
                       for your own personal, non-commercial use, without
                       paying a fee. You may not use the Licensed Work,
