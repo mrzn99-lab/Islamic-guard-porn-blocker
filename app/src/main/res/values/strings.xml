@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ -->
+
+
 <resources>
     <string name="accessibility_desc">Islamic Guard monitors content to keep you protected.</string>
     <string name="app_name">Islamic Guard</string>

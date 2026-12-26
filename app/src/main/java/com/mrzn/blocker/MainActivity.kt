@@ -1,10 +1,11 @@
 package com.mrzn.blocker
 
 /*
- * Copyright (c) 2026 MRZN
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
  *
- * Licensed under the MIT License.
- * See the LICENSE file in the project root for details.
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
  */
 
 import android.content.Intent

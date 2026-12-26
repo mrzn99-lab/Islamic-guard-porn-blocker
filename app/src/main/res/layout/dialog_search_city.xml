@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ -->
+
+
 <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <EditText android:textSize="16.0sp" android:textColor="#ffffff" android:textColorHint="#5c6f66" android:id="@id/etCitySearch" android:background="@drawable/card_premium" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:hint="Search city..." android:maxLines="1" android:inputType="text" />

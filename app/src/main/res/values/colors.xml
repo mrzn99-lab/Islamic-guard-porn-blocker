@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ -->
+
+
 <resources>
     <color name="bg_black">#050a08</color>
     <color name="bg_card">#0f1f18</color>

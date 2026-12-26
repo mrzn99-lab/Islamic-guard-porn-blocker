@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ -->
+
+
 <FrameLayout android:id="@id/badgeRoot" android:background="#00000000" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <ImageView android:layout_gravity="center" android:id="@id/widgetBadgeImg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_milestone" android:scaleType="fitCenter" />

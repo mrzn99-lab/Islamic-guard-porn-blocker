@@ -1,3 +1,11 @@
+/*
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ */
+
 package com.mrzn.blocker
 
 import android.app.KeyguardManager

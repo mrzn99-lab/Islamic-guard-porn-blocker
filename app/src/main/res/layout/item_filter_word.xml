@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!--
+ * Copyright (c) 2026 MRZN Apps & Games
+ * All Rights Reserved.
+ *
+ * Licensed under the proprietary license in the LICENSE file.
+ * Unauthorized use, reproduction, modification, or distribution is prohibited.
+ -->
+
+
 <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/card_premium" android:padding="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dp"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <TextView android:textSize="14.0sp" android:textColor="@color/text_white" android:id="@id/tvWord" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="word" android:layout_weight="1.0" android:fontFamily="monospace" />
