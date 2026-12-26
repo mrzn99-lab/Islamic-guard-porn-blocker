@@ -1,0 +1,48 @@
+# Custom View IDs & Container IDs for Reels / Shorts / Spotlight Detection
+# One ID or substring per line. Comments start with #.
+
+# Facebook & Facebook Lite Reels
+com.facebook.katana:id/reels_viewer
+com.facebook.katana:id/clips_viewer
+com.facebook.katana:id/reel_player
+com.facebook.katana:id/reels_feed
+com.facebook.katana:id/fb_reels
+com.facebook.katana:id/reels_surface
+com.facebook.lite:id/reels_viewer
+com.facebook.lite:id/clips_viewer
+reels_tab_container
+fb_reels_surface
+
+# Instagram & Instagram Lite Reels (Clips)
+com.instagram.android:id/clips_viewer
+com.instagram.android:id/clips_video_container
+com.instagram.android:id/clips_media_component
+com.instagram.android:id/clips_viewer_view_pager
+com.instagram.android:id/clips_swipe_refresh_container
+com.instagram.android:id/clips_right_action_bar
+com.instagram.android:id/clips_ufi_container
+com.instagram.android:id/clips_audio_attribution
+com.instagram.android:id/clips_action_bar
+com.instagram.lite:id/clips_viewer
+clips_viewer_view_pager
+clips_viewer_root
+
+# YouTube Shorts
+reel_progress_bar
+reel_recycler
+reel_player_page
+shorts_player
+shorts_progress
+reel_watch_fragment_root
+
+# TikTok / TikTok Lite / Pure Short Video
+com.zhiliaoapp.musically:id/feed_container
+com.ss.android.ugc.trill:id/feed_container
+com.zhiliaoapp.musically:id/viewpager
+com.ss.android.ugc.trill:id/viewpager
+com.tiktok.lite.go:id/viewpager
+
+# Snapchat Spotlight
+com.snapchat.android:id/spotlight
+spotlight_opera_page
+spotlight_feed

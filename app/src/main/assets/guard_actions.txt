@@ -1,0 +1,16 @@
+uninstall
+force stop
+force-stop
+disable
+deactivate
+clear data
+clear storage
+remove admin
+turn off
+stop
+আনইনস্টল
+জোর করে বন্ধ
+ডিজেবল
+卸载
+强行停止
+अनइंस्टॉल

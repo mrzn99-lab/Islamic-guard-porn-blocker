@@ -1,0 +1,19 @@
+# NSFW Threshold Configuration — calibrated defaults (hidden tuning panel available via 7 taps on version footer in Settings)
+# Test Mode is OFF (0) by default so full protection timer stays active for users.
+min_confidence=0.92
+explicit_strong=0.92
+benign_max=0.18
+skin_strong=0.15
+explicit_weak=0.89
+benign_weak_max=0.24
+skin_weak=0.13
+min_detail=0.051
+max_red_ratio=0.26
+scan_saturation=0.62
+need_strong=2
+need_weak=3
+window_ms=10000
+alert_single=0.99
+strict_full_frame=1
+allow_single_alert=0
+test_fast_block_page=0

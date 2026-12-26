@@ -1,0 +1,166 @@
+.gov
+.gov.bd
+.gov.in
+.gov.uk
+.edu
+.edu.bd
+.ac.bd
+.ac.uk
+.mil
+wikipedia.org
+github.com
+stackoverflow.com
+google.com
+youtube.com
+facebook.com
+twitter.com
+instagram.com
+linkedin.com
+reddit.com
+quora.com
+medium.com
+bbc.com
+cnn.com
+aljazeera.com
+prothomalo.com
+bdnews24.com
+daraz.com
+amazon.com
+ebay.com
+paypal.com
+bkash.com
+nagad.com
+du.ac.bd
+buet.ac.bd
+
+# Safe Educational, Religious, Medical & Protection Contexts
+islamic guard
+islamic
+islam
+quran
+hadith
+sunnah
+tafsir
+fatwa
+haram
+halal
+dua
+prayer
+namaz
+roja
+fasting
+blocker
+block
+protection
+protect
+shield
+guard
+parental control
+parental
+content filter
+filter
+internet safety
+online safety
+safe
+what is
+what are
+meaning
+definition
+dictionary
+help
+problem
+solution
+info
+learn
+about
+awareness
+recovery
+rehab
+therapy
+counsel
+counseling
+counselling
+support
+addiction
+nofap
+how to quit
+how to stop
+quit
+avoid
+prevent
+cause
+symptom
+cure
+warning
+harm
+damages
+side effect
+consequence
+danger
+risk
+break free
+keep away
+overcome
+discipline
+habit
+streak
+self care
+selfcare
+mental
+psychology
+wellbeing
+wellness
+medical
+doctor
+health
+treatment
+sex education
+sexual health
+news
+report
+education
+educational
+research
+study
+admission
+exam
+result
+registration
+efiling
+board
+ministry
+lesson
+course
+tutorial
+review
+lecture
+class
+family
+kids
+children
+child
+adolescent
+youth
+
+# Bangla & Hindi Safe Terms
+শিক্ষা
+সচেতনতা
+স্বাস্থ্য
+চিকিৎসা
+সংবাদ
+ইসলাম
+কুরআন
+হাদিস
+মুক্তি
+পরীক্ষা
+ফলাফল
+ভর্তি
+स्वास्थ्य
+शिक्षा
+जागरूकता
+রাসুলুল্লাহ
+আসক্তি থেকে মুক্তি
+পর্ন আসক্তি
+পর্নোগ্রাফি থেকে মুক্তি
+হস্তমৈথুন থেকে মুক্তি
+তওবা 
