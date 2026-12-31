@@ -397,6 +397,7 @@ Do not use the app to monitor another person's device without appropriate author
 
 **Made with ❤️ for the Ummah**
 
-Copyright © 2026 MRZN Apps & Games
+Copyright © 2026 MRZN Apps & Games 
+*Proprietary License — All Rights Reserved *
 
 </div>
