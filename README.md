@@ -371,9 +371,9 @@ Please use [GitHub Issues](../../issues) and [Pull Requests](../../pulls).
 | Platform | Link |
 |---|---|
 | GitHub | [github.com/mrzn99-lab](https://github.com/mrzn99-lab) |
-| Website | [mrzn99-lab.github.io/MRZN.website](https://mrzn99-lab.github.io/MRZN.website/) |
+| Website | [MRZN Apps & Games](https://mrzn99-lab.github.io/MRZN.website/) |
 | YouTube | [MRZN Apps & Games](https://youtube.com/@mrznapps_games) |
-
+|Telegram | [Islamic Guard](https://t.me/IslamicGuard) |
 ---
 
 ## ⚠️ Disclaimer
